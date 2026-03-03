@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let Staff = [
+            { id = 1, name = 'Nguyễn Văn A', age = 22, wega = 3.000, position = "1.Developer", "2.Tester", "3.Manager", "4.Intern"},
+            { id = 1, name = 'Nguyễn Văn B', age = 18, wega = 5.000, position = "1.Developer", "2.Tester", "3.Manager", "4.Intern"},
+            { id = 1, name = 'Nguyễn Văn C', age = 30, wega = 7.000, position = "1.Developer", "2.Tester", "3.Manager", "4.Intern"},
+        ];
+
+
+
+        function addStaff(Staff) {
+            let id = +prompt("Nhập id mới :")
+            let name = prompt("Nhập tên mới :")
+            let age = +prompt("Nhập tuổi mới :")
+            let wega = +prompt("Nhập lương mới :")
+            let position = prompt("Chọn chức vụ mới (1.Developer, 2.Tester, 3.Manager, 4.Intern)")
+            let Staffs = {
+                id: id
+                
+
+
+            }
+            Staff.push()
+            console.log(add);
+            
+
+
+
+
+        }
+
+
+        do {
+            let choice = prompt(`---Quản lý nhân sự---
+1.Hiện thị sanh sách
+2.Thêm nhân viên
+3.Xóa nhân viên
+4.Sửa nhân viên
+5.Tìm nhân viên
+6.Lọc nhân viên theo chức vụ 
+7.Tính tổng lương
+8.Sắp xếp theo nhân viên theo lương
+9.Tìm kiếm nhân viên theo khoảng lươn`)
+
+
+
+
+            switch (choice) {
+                case 1:
+                    addStaff()
+                    break;
+                case 2:
+                    break;
+
+                default:
+                    break;
+            }
+
+
+
+        } while (condition);
+    </script>
+</body>
+
+</html>
